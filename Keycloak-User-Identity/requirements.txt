@@ -1,0 +1,2 @@
+flask
+pyjwt[crypto]>=2.15.1
